@@ -5,21 +5,21 @@
 class BrewPotato < Formula
   desc "A cute TUI for managing Homebrew apps"
   homepage "https://github.com/mrSamDev/brew-potato"
-  version "0.0.6"
+  version "0.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mrSamDev/brew-potato/releases/download/v0.0.6/brew-potato_0.0.6_darwin_amd64.tar.gz"
-      sha256 "a184d0f59b6bd148df9a20efda3d1ede47403316e469dab72c26bc286fc5c06c"
+      url "https://github.com/mrSamDev/brew-potato/releases/download/v0.1.0/brew-potato_0.1.0_darwin_amd64.tar.gz"
+      sha256 "403cd460bb0d4e19723a01de3858c35b18863e55a70a3fc06ef6521d7a581fe6"
 
       define_method(:install) do
         bin.install "brew-potato"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mrSamDev/brew-potato/releases/download/v0.0.6/brew-potato_0.0.6_darwin_arm64.tar.gz"
-      sha256 "95d7e283763c1740b3d323977fd0ec5150450e95d8c03f313b487dec300a36a2"
+      url "https://github.com/mrSamDev/brew-potato/releases/download/v0.1.0/brew-potato_0.1.0_darwin_arm64.tar.gz"
+      sha256 "762db642c81c83def67a23b5efa0ca851e45de52b8fa04c7d36f5368f0b976b5"
 
       define_method(:install) do
         bin.install "brew-potato"
@@ -29,15 +29,15 @@ class BrewPotato < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mrSamDev/brew-potato/releases/download/v0.0.6/brew-potato_0.0.6_linux_amd64.tar.gz"
-      sha256 "60e882c164a3c44c7c2354df7b7efe4859f7828efc1fe1a6fa2119d1bd6164ad"
+      url "https://github.com/mrSamDev/brew-potato/releases/download/v0.1.0/brew-potato_0.1.0_linux_amd64.tar.gz"
+      sha256 "bf9e27545d21ea23620e25464ebda96e3e3c38fb913bef6a88d6d85c9cc4cca8"
       define_method(:install) do
         bin.install "brew-potato"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mrSamDev/brew-potato/releases/download/v0.0.6/brew-potato_0.0.6_linux_arm64.tar.gz"
-      sha256 "a42f93302a4cd7b470a3aa867dd65aa3209fd9448ec91cbc4f4587e9c5968e74"
+      url "https://github.com/mrSamDev/brew-potato/releases/download/v0.1.0/brew-potato_0.1.0_linux_arm64.tar.gz"
+      sha256 "9dd7955feebdaf5959a6a1671c1f6a63157d213ae89e07b9b3bc7aedc7430cc7"
       define_method(:install) do
         bin.install "brew-potato"
       end
